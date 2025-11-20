@@ -1,0 +1,5 @@
+site_name: Invoice Application for Extraction Docs
+nav:
+  - Home: index.md
+plugins:
+  - techdocs-core
